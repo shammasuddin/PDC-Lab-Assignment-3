@@ -26,4 +26,13 @@ public class DebugDemo {
 
         MPI.Finalize();
     }
+
+    /** Each rank adds the numbers 1..100 that belong to it (cyclic split). */
+    private static int computePartialSum(int rank, int size) {
+        int sum = 0;
+        for (int i = rank + 1; i <= 100; i += size) {
+            sum += i;
+        }
+        return sum;
+    }
 }
