@@ -14,3 +14,8 @@ if "%1"=="halt"   goto halt
 if "%1"=="run"    goto run
 echo Usage: cluster_admin.bat [boot^|status^|clean^|halt^|run]
 goto end
+
+:boot
+REM Start the daemon on this node (run on every node listed in machines)
+call mpjdaemon.bat -boot
+goto end
