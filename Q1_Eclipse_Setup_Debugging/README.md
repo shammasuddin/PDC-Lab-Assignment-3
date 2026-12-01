@@ -7,3 +7,9 @@
 - MPJ Express v0.44 extracted, e.g. `C:\Users\shamm\Downloads\mpj-v0_44\mpj-v0_44`.
 - Environment variables: `MPJ_HOME` = install folder, and `%MPJ_HOME%\bin` added to `PATH`.
 - The MPJ Express Debugger package (Eclipse plugin JAR) downloaded from the MPJ Express website.
+
+## 2. Installing the debugger plugin
+1. Unzip the MPJ Express Debugger package.
+2. Copy the debugger `.jar` file into `<eclipse-install>\plugins`.
+3. Close Eclipse, then right-click `eclipse.exe` → **Run as administrator** so the new plugin is registered.
+4. Open **Run → Run Configurations…** and confirm **MPJ Express Application** appears in the left list.
