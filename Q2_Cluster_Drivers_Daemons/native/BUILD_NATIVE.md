@@ -10,3 +10,7 @@ Prerequisites: Visual Studio (Desktop development with C++), MS-MPI runtime + SD
    - `C:\Program Files (x86)\Microsoft SDKs\MPI\Include`
 4. **Linker → General → Additional Library Directories**: `C:\Program Files (x86)\Microsoft SDKs\MPI\Lib\x64`
 5. **Linker → Input → Additional Dependencies**: add `msmpi.lib`.
+6. **Header Files → Add → Existing Item…** → all `*.h` from `%MPJ_HOME%\src\mpjdev\natmpjdev\lib`.
+7. **Source Files → Add → Existing Item…** → all `*.c` from the same folder.
+8. **Build → Build Solution** (Release | x64) → produces `x64\Release\nativempjdev.dll`.
+9. Copy `nativempjdev.dll` into `%MPJ_HOME%\lib`.
