@@ -19,4 +19,7 @@ public class ScatterGather {
 
     /** Number of integers each process receives. */
     private static final int UNIT_SIZE = 4;
+
+    /** Rank of the coordinator process. */
+    private static final int ROOT = 0;
 }
