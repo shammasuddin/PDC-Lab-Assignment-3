@@ -66,6 +66,9 @@ public class PingPong {
         } else {
             while (counter[0] < LIMIT) {
                 MPI.COMM_WORLD.Recv(counter, 0, 1, MPI.INT, 0, PING_TAG);
+                System.out.println("[Rank 1] received counter = " + counter[0]
+                        + ", incrementing to " + (counter[0] + 1));
+                counter[0] = counter[0] + 1;   // Process 1 increments by 1
             }
         }
     }
