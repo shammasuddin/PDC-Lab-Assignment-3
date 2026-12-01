@@ -6,3 +6,11 @@ REM  Usage: cluster_admin.bat [boot|status|clean|halt|run]
 REM ------------------------------------------------------------------
 if "%MPJ_HOME%"=="" set MPJ_HOME=C:\Users\shamm\Downloads\mpj-v0_44\mpj-v0_44
 set PATH=%MPJ_HOME%\bin;%PATH%
+
+if "%1"=="boot"   goto boot
+if "%1"=="status" goto status
+if "%1"=="clean"  goto clean
+if "%1"=="halt"   goto halt
+if "%1"=="run"    goto run
+echo Usage: cluster_admin.bat [boot^|status^|clean^|halt^|run]
+goto end
