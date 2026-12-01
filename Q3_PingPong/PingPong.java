@@ -15,4 +15,7 @@ import mpi.MPIException;
  * Author: Shammas Ud Din (247154), BSCYS-F24-B
  */
 public class PingPong {
+
+    /** Counter value at which both processes stop exchanging messages. */
+    private static final int LIMIT = 10;
 }
