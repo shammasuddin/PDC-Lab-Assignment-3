@@ -13,3 +13,7 @@
 2. Copy the debugger `.jar` file into `<eclipse-install>\plugins`.
 3. Close Eclipse, then right-click `eclipse.exe` → **Run as administrator** so the new plugin is registered.
 4. Open **Run → Run Configurations…** and confirm **MPJ Express Application** appears in the left list.
+
+## 3. Project and multicore run configuration
+1. **File → New → Java Project** (e.g. `MPJEclipseTest`).
+2. **Build Path → Configure Build Path → Libraries → Add External JARs** → `%MPJ_HOME%\lib\mpj.jar`.
