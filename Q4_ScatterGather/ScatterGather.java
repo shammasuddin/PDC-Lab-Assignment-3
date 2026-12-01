@@ -56,5 +56,6 @@ public class ScatterGather {
         for (int i = 0; i < UNIT_SIZE; i++) {
             recvBuf[i] = recvBuf[i] * 2;
         }
+        System.out.println("[Rank " + rank + "] doubled  " + Arrays.toString(recvBuf));
     }
 }
