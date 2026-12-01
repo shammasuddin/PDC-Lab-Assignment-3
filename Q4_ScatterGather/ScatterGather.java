@@ -57,5 +57,9 @@ public class ScatterGather {
             recvBuf[i] = recvBuf[i] * 2;
         }
         System.out.println("[Rank " + rank + "] doubled  " + Arrays.toString(recvBuf));
+
+        // Gather: every rank sends its doubled chunk back to root
+        MPI.COMM_WORLD.Gather(recvBuf, 0, UNIT_SIZE, MPI.INT,
+                              resultBuf, 0, UNIT_SIZE, MPI.INT, ROOT);
     }
 }
