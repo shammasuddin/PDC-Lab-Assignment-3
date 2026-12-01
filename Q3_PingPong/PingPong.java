@@ -71,6 +71,8 @@ public class PingPong {
                 counter[0] = counter[0] + 1;   // Process 1 increments by 1
                 MPI.COMM_WORLD.Send(counter, 0, 1, MPI.INT, 0, PONG_TAG);
             }
+            System.out.println("[Rank 1] Final counter = " + counter[0]
+                    + ". Exiting loop.");
         }
     }
 }
