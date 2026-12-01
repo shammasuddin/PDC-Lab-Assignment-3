@@ -8,3 +8,5 @@ Prerequisites: Visual Studio (Desktop development with C++), MS-MPI runtime + SD
    - `%JAVA_HOME%\include`
    - `%JAVA_HOME%\include\win32`
    - `C:\Program Files (x86)\Microsoft SDKs\MPI\Include`
+4. **Linker → General → Additional Library Directories**: `C:\Program Files (x86)\Microsoft SDKs\MPI\Lib\x64`
+5. **Linker → Input → Additional Dependencies**: add `msmpi.lib`.
