@@ -29,3 +29,8 @@ goto end
 REM Kill leftover Java processes started by the daemons on all nodes
 java -jar "%MPJ_HOME%\lib\daemonmanager.jar" -clean -m machines
 goto end
+
+:halt
+REM Stop the daemon
+call mpjdaemon.bat -halt
+goto end
