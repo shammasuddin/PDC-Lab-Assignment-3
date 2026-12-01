@@ -19,3 +19,8 @@ goto end
 REM Start the daemon on this node (run on every node listed in machines)
 call mpjdaemon.bat -boot
 goto end
+
+:status
+REM Check daemon state on every node listed in the machines file
+java -jar "%MPJ_HOME%\lib\daemonmanager.jar" -status -m machines
+goto end
