@@ -24,3 +24,8 @@ Ranks are placed on the hosts in the order they are listed.
 | Halt | `mpjdaemon.bat -halt` | `mpjhalt machines` |
 
 Helper scripts: [`cluster_admin.bat`](cluster_admin.bat), [`cluster_admin.sh`](cluster_admin.sh).
+
+## 5. JVM options, application arguments and logging
+- JVM options go **before** the class name: `mpjrun.bat -np 2 -Xms256M -Xmx512M JvmArgsDemo alpha beta gamma`
+- Application arguments go **after** the class name and are returned by `String[] appArgs = MPI.Init(args);`
+  (demo: [`JvmArgsDemo.java`](JvmArgsDemo.java)).
