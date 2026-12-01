@@ -61,6 +61,8 @@ public class PingPong {
                 System.out.println("[Rank 0] PONG <- received counter = "
                         + counter[0] + " from Rank 1");
             }
+            System.out.println("[Rank 0] Threshold " + LIMIT
+                    + " reached. Ping-Pong finished.");
         }
     }
 }
