@@ -23,5 +23,14 @@ public class JvmArgsDemo {
         int rank = MPI.COMM_WORLD.Rank();
         int size = MPI.COMM_WORLD.Size();
         long maxHeapMb = Runtime.getRuntime().maxMemory() / (1024 * 1024);
+
+        StringBuilder sb = new StringBuilder();
+        for (String a : appArgs) {
+            sb.append(a).append(' ');
+        }
+
+        System.out.println("Rank " + rank + "/" + size
+                + " | max heap = " + maxHeapMb + " MB"
+                + " | app args (" + appArgs.length + ") = " + sb.toString().trim());
     }
 }
