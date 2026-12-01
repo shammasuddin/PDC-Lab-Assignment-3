@@ -24,4 +24,10 @@ public class PingPong {
 
     /** Message tag used for the "pong" (1 -> 0) direction. */
     private static final int PONG_TAG = 200;
+
+    public static void main(String[] args) throws MPIException {
+
+        // ---------- Stage 1: initialise the MPI environment ----------
+        MPI.Init(args);
+    }
 }
