@@ -48,5 +48,10 @@ public class PingPong {
 
         // One-element buffer: MPJ Express sends/receives Java arrays.
         int[] counter = new int[1];
+
+        // ---------- Stage 2: exchange data (ping-pong loop) ----------
+        if (rank == 0) {
+            counter[0] = 0;   // Process 0 initialises the counter
+        }
     }
 }
