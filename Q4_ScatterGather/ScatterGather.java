@@ -30,5 +30,7 @@ public class ScatterGather {
         int rank = MPI.COMM_WORLD.Rank();
         int size = MPI.COMM_WORLD.Size();
         int total = size * UNIT_SIZE;          // 4 x 4 = 16 integers
+
+        int[] sendBuf = new int[total];        // full dataset (used at root)
     }
 }
