@@ -40,6 +40,10 @@ public class ScatterGather {
             for (int i = 0; i < total; i++) {
                 sendBuf[i] = i + 1;
             }
+            System.out.println("[Root " + rank + "] Processes = " + size
+                    + ", unit size = " + UNIT_SIZE);
+            System.out.println("[Root " + rank + "] Original array (" + total + " values):");
+            System.out.println("         " + Arrays.toString(sendBuf));
         }
     }
 }
