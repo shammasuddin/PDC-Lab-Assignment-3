@@ -34,3 +34,11 @@ goto end
 REM Stop the daemon
 call mpjdaemon.bat -halt
 goto end
+
+:run
+REM Cluster run with niodev, 4 processes, JVM heap limits and a shared wdir
+call mpjrun.bat -np 4 -dev niodev -machinesfile machines -wdir C:\mpjwork\ ^
+     -Xms256m -Xmx1024m PingPong arg1 arg2
+goto end
+
+:end
