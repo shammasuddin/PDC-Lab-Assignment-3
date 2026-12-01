@@ -42,5 +42,9 @@ public class PingPong {
             MPI.Finalize();
             return;
         }
+
+        System.out.println("[Rank " + rank + "] started on " + node
+                + " (communicator size = " + size + ")");
+
     }
 }
