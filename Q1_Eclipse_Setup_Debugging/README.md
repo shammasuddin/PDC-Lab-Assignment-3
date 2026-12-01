@@ -17,3 +17,6 @@
 ## 3. Project and multicore run configuration
 1. **File → New → Java Project** (e.g. `MPJEclipseTest`).
 2. **Build Path → Configure Build Path → Libraries → Add External JARs** → `%MPJ_HOME%\lib\mpj.jar`.
+3. Right-click **MPJ Express Application → New** and select the project and main class.
+4. Set the MPJ_HOME/environment path, **number of processes** (e.g. 2) and **device = multicore**.
+5. **Apply → Run**.
