@@ -61,5 +61,10 @@ public class ScatterGather {
         // Gather: every rank sends its doubled chunk back to root
         MPI.COMM_WORLD.Gather(recvBuf, 0, UNIT_SIZE, MPI.INT,
                               resultBuf, 0, UNIT_SIZE, MPI.INT, ROOT);
+
+        if (rank == ROOT) {
+            System.out.println("[Root " + rank + "] Gathered array (doubled values):");
+            System.out.println("         " + Arrays.toString(resultBuf));
+        }
     }
 }
