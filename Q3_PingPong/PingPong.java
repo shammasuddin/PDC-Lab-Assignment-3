@@ -56,6 +56,10 @@ public class PingPong {
                 System.out.println("[Rank 0] PING -> sending counter = "
                         + counter[0] + " to Rank 1");
                 MPI.COMM_WORLD.Send(counter, 0, 1, MPI.INT, 1, PING_TAG);
+
+                MPI.COMM_WORLD.Recv(counter, 0, 1, MPI.INT, 1, PONG_TAG);
+                System.out.println("[Rank 0] PONG <- received counter = "
+                        + counter[0] + " from Rank 1");
             }
         }
     }
