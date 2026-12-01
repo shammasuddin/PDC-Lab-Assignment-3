@@ -2,3 +2,16 @@ import java.util.Arrays;
 
 import mpi.MPI;
 import mpi.MPIException;
+
+/**
+ * PDC Lab - Assignment 3, Question 4
+ * Collective communication with MPI Scatter and Gather in MPJ Express.
+ *
+ * Root (Process 0) fills an array of 16 integers, scatters 4 integers
+ * (UNIT_SIZE) to every process, each process doubles its 4 values locally,
+ * and Gather() collects the doubled values back into a new buffer at root.
+ *
+ * Run (multicore):  mpjrun.bat -np 4 ScatterGather
+ *
+ * Author: Shammas Ud Din (247154), BSCYS-F24-B
+ */
