@@ -1,0 +1,31 @@
+{
+    "version": "2.0.0",
+    "options": {
+        "env": {
+            "MPJ_HOME": "C:\\Users\\shamm\\Downloads\\mpj-v0_44\\mpj-v0_44",
+            "JAVA_HOME": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.21.10002-hotspot",
+            "PATH": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.21.10002-hotspot\\bin;C:\\Users\\shamm\\Downloads\\mpj-v0_44\\mpj-v0_44\\bin;${env:PATH}"
+        },
+        "shell": {
+            "executable": "cmd.exe",
+            "args": [
+                "/d",
+                "/c"
+            ]
+        }
+    },
+    "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true,
+        "showReuseMessage": false
+    },
+    "tasks": [
+        {
+            "label": "MPJ: Verify environment",
+            "type": "shell",
+            "command": "echo MPJ_HOME=%MPJ_HOME% && java -version && javac -version && dir /b %MPJ_HOME%\\lib\\mpj.jar %MPJ_HOME%\\bin\\mpjrun.bat",
+            "problemMatcher": []
+        }
+    ]
+}
