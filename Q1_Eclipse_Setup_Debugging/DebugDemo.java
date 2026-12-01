@@ -1,2 +1,14 @@
 import mpi.MPI;
 import mpi.MPIException;
+
+/**
+ * PDC Lab - Assignment 3, Question 1
+ * Small program used to practise the MPJ Express debugging workflow.
+ *
+ * Put a breakpoint on the line marked "BREAKPOINT" and start the
+ * MPJ Express Application in Debug mode with the parameter debug = 8000.
+ * In the Debug perspective every rank appears as its own thread, so you
+ * can Step Into (F5), Step Over (F6) and Step Return (F7) per process.
+ *
+ * Author: Shammas Ud Din (247154), BSCYS-F24-B
+ */
