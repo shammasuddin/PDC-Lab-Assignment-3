@@ -51,5 +51,10 @@ public class ScatterGather {
                                recvBuf, 0, UNIT_SIZE, MPI.INT, ROOT);
 
         System.out.println("[Rank " + rank + "] received " + Arrays.toString(recvBuf));
+
+        // Local computation: double every received value
+        for (int i = 0; i < UNIT_SIZE; i++) {
+            recvBuf[i] = recvBuf[i] * 2;
+        }
     }
 }
