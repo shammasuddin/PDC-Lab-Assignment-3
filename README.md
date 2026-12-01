@@ -25,3 +25,14 @@ javac -cp %MPJ_HOME%\lib\mpj.jar -d out Q3_PingPong\PingPong.java
 cd out
 mpjrun.bat -np 2 PingPong
 ```
+
+## One-click run scripts (Windows)
+| Script | What it runs |
+|---|---|
+| `run_q1_debugdemo.bat` | Q1 `DebugDemo` with `-np 2 -dev multicore` |
+| `run_q2_jvmargs.bat` | Q2 `JvmArgsDemo` with `-Xms256M -Xmx512M` and args `alpha beta gamma` |
+| `run_q3_pingpong.bat` | Q3 `PingPong` with `-np 2 -dev multicore` |
+| `run_q4_scattergather.bat` | Q4 `ScatterGather` with `-np 4 -dev multicore` |
+
+Each script sets `MPJ_HOME`, `JAVA_HOME` and `PATH`, compiles into `out\` with `mpj.jar`
+and starts the program through `mpjrun.bat`.
