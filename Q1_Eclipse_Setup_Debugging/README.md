@@ -28,3 +28,9 @@
 4. Each rank appears as a separate thread; select a thread and use **Step Into (F5)**,
    **Step Over (F6)** and **Step Return (F7)**; watch `rank`, `size`, `partial` in the Variables view.
 
+## 5. Remote debugging: multicore vs cluster
+| | Multicore mode | Cluster mode |
+|---|---|---|
+| Processes | Threads inside one JVM on one host | One JVM per rank on different nodes |
+| Debug endpoint | One JDWP socket on `localhost:8000` | One socket per process on its own node |
+| How Eclipse attaches | Remote Java Application → host + port | Hosts/ports come from the configuration (machines) file |
