@@ -52,6 +52,11 @@ public class PingPong {
         // ---------- Stage 2: exchange data (ping-pong loop) ----------
         if (rank == 0) {
             counter[0] = 0;   // Process 0 initialises the counter
+            while (counter[0] < LIMIT) {
+                System.out.println("[Rank 0] PING -> sending counter = "
+                        + counter[0] + " to Rank 1");
+                MPI.COMM_WORLD.Send(counter, 0, 1, MPI.INT, 1, PING_TAG);
+            }
         }
     }
 }
