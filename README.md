@@ -18,3 +18,10 @@ multicore configuration from **VS Code** on Windows (JDK 17).
 1. Extract MPJ Express to `C:\Users\shamm\Downloads\mpj-v0_44\mpj-v0_44` (this is `MPJ_HOME`).
 2. Open this folder in VS Code – `.vscode/tasks.json` sets `MPJ_HOME`, `JAVA_HOME` and `PATH`.
 3. **Terminal → Run Task…** and pick a task, e.g. `Q3: Run PingPong (np=2, multicore)`.
+
+## Manual commands
+```
+javac -cp %MPJ_HOME%\lib\mpj.jar -d out Q3_PingPong\PingPong.java
+cd out
+mpjrun.bat -np 2 PingPong
+```
