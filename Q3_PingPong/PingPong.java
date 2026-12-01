@@ -63,6 +63,10 @@ public class PingPong {
             }
             System.out.println("[Rank 0] Threshold " + LIMIT
                     + " reached. Ping-Pong finished.");
+        } else {
+            while (counter[0] < LIMIT) {
+                MPI.COMM_WORLD.Recv(counter, 0, 1, MPI.INT, 0, PING_TAG);
+            }
         }
     }
 }
