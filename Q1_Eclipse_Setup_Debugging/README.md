@@ -20,3 +20,11 @@
 3. Right-click **MPJ Express Application → New** and select the project and main class.
 4. Set the MPJ_HOME/environment path, **number of processes** (e.g. 2) and **device = multicore**.
 5. **Apply → Run**.
+
+## 4. Local debugging
+1. In the **MPJ Parameters** tab add parameter `debug` with value `8000`.
+2. Double-click the left gutter to place breakpoints (see the `BREAKPOINT` line in `DebugDemo.java`).
+3. Launch with **Debug** and switch to the **Debug Perspective**.
+4. Each rank appears as a separate thread; select a thread and use **Step Into (F5)**,
+   **Step Over (F6)** and **Step Return (F7)**; watch `rank`, `size`, `partial` in the Variables view.
+
