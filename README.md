@@ -36,3 +36,23 @@ mpjrun.bat -np 2 PingPong
 
 Each script sets `MPJ_HOME`, `JAVA_HOME` and `PATH`, compiles into `out\` with `mpj.jar`
 and starts the program through `mpjrun.bat`.
+
+## Screenshots
+| # | Screenshot | Shows |
+|---|---|---|
+| 1 | [MPJ_HOME folder](screenshots/01_mpj_home_folder.png) | Extracted MPJ Express v0.44 (`bin`, `lib`, `conf`, `debugger`, `src`) |
+| 2 | [mpj.jar](screenshots/02_mpj_lib_mpj_jar.png) | `lib\mpj.jar` used on the compile classpath |
+| 3 | [Debugger plugin](screenshots/03_q1_debugger_plugin.png) | MPJ Express Debugger Eclipse plugin project (`plugin.xml`) |
+| 4 | [DebugDemo code](screenshots/04_q1_debugdemo_code.png) | Breakpoint line used for the debugging workflow |
+| 5 | [DebugDemo output](screenshots/05_q1_debugdemo_output.png) | Two ranks print their partial sums (2500 + 2550 = 5050) |
+| 6 | [Native JNI sources](screenshots/06_q2_native_jni_sources.png) | `.c`/`.h` files compiled into `nativempjdev.dll` |
+| 7 | [machines file](screenshots/07_q2_machines_file.png) | One host name / IP per line |
+| 8 | [Daemon script](screenshots/08_q2_cluster_admin_script.png) | boot / status / clean / halt commands |
+| 9 | [JvmArgsDemo code](screenshots/09_q2_jvmargs_code.png) | `MPI.Init(args)` returns the application arguments |
+| 10 | [JvmArgsDemo output](screenshots/10_q2_jvmargs_output.png) | 512 MB heap and `alpha beta gamma` received by each rank |
+| 11 | [Log levels](screenshots/11_q2_log_levels_conf.png) | `mpjexpress.conf` log level keys |
+| 12 | [PingPong code](screenshots/12_q3_pingpong_code.png) | Send/Recv loop on rank 0 |
+| 13 | [PingPong output (start)](screenshots/13_q3_pingpong_output_start.png) | Compile + `mpjrun.bat -np 2` start-up |
+| 14 | [PingPong output (end)](screenshots/14_q3_pingpong_output_end.png) | Counter reaches 10, both ranks finalize |
+| 15 | [ScatterGather code](screenshots/15_q4_scattergather_code.png) | `Scatter()`, local doubling, `Gather()` |
+| 16 | [ScatterGather output](screenshots/16_q4_scattergather_output.png) | 16 values scattered to 4 ranks and gathered doubled |
