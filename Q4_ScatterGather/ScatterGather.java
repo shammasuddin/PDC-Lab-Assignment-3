@@ -45,5 +45,9 @@ public class ScatterGather {
             System.out.println("[Root " + rank + "] Original array (" + total + " values):");
             System.out.println("         " + Arrays.toString(sendBuf));
         }
+
+        // Scatter: root sends UNIT_SIZE consecutive elements to each rank
+        MPI.COMM_WORLD.Scatter(sendBuf, 0, UNIT_SIZE, MPI.INT,
+                               recvBuf, 0, UNIT_SIZE, MPI.INT, ROOT);
     }
 }
