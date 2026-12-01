@@ -1,0 +1,8 @@
+# Q2 – Cluster Execution, Device Drivers, Native Compilation and Daemons
+
+## 1. Communication devices
+| Device | How it works | Best for |
+|---|---|---|
+| `niodev` | Pure Java, uses Java NIO sockets over Ethernet/TCP. One JVM per rank, started by the daemon on each node. | Clusters / networks of PCs, portable |
+| `hybdev` | Hybrid: inside a node ranks are threads using the shared-memory (multicore/smpdev) device, between nodes it uses `niodev`. | Clusters of multicore machines |
+| `native` | JNI wrapper (`nativempjdev.dll`) forwards MPJ calls to a native MPI (MS-MPI, MPICH, Open MPI). Launched through `mpiexec`. | Fast interconnects, tuned native collectives |
