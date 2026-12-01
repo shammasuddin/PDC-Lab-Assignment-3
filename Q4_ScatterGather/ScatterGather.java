@@ -33,5 +33,6 @@ public class ScatterGather {
 
         int[] sendBuf = new int[total];        // full dataset (used at root)
         int[] recvBuf = new int[UNIT_SIZE];    // local chunk on every rank
+        int[] resultBuf = new int[total];      // gathered results (root)
     }
 }
