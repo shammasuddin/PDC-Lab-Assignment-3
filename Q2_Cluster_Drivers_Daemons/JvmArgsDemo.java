@@ -32,5 +32,7 @@ public class JvmArgsDemo {
         System.out.println("Rank " + rank + "/" + size
                 + " | max heap = " + maxHeapMb + " MB"
                 + " | app args (" + appArgs.length + ") = " + sb.toString().trim());
+
+        MPI.Finalize();
     }
 }
