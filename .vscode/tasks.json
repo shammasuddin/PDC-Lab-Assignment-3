@@ -26,6 +26,18 @@
             "type": "shell",
             "command": "echo MPJ_HOME=%MPJ_HOME% && java -version && javac -version && dir /b %MPJ_HOME%\\lib\\mpj.jar %MPJ_HOME%\\bin\\mpjrun.bat",
             "problemMatcher": []
+        },
+        {
+            "label": "Q1: Run DebugDemo (np=2, multicore)",
+            "type": "shell",
+            "command": "javac -cp %MPJ_HOME%\\lib\\mpj.jar -d out Q1_Eclipse_Setup_Debugging\\DebugDemo.java && cd out && mpjrun.bat -np 2 -dev multicore DebugDemo",
+            "problemMatcher": []
+        },
+        {
+            "label": "Q2: Run JvmArgsDemo (np=2, -Xmx512M, app args)",
+            "type": "shell",
+            "command": "javac -cp %MPJ_HOME%\\lib\\mpj.jar -d out Q2_Cluster_Drivers_Daemons\\JvmArgsDemo.java && cd out && mpjrun.bat -np 2 -Xms256M -Xmx512M JvmArgsDemo alpha beta gamma",
+            "problemMatcher": []
         }
     ]
 }
