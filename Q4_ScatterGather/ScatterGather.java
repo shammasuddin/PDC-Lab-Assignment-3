@@ -66,5 +66,7 @@ public class ScatterGather {
             System.out.println("[Root " + rank + "] Gathered array (doubled values):");
             System.out.println("         " + Arrays.toString(resultBuf));
         }
+
+        MPI.Finalize();
     }
 }
