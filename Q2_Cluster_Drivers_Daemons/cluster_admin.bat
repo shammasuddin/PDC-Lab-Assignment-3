@@ -24,3 +24,8 @@ goto end
 REM Check daemon state on every node listed in the machines file
 java -jar "%MPJ_HOME%\lib\daemonmanager.jar" -status -m machines
 goto end
+
+:clean
+REM Kill leftover Java processes started by the daemons on all nodes
+java -jar "%MPJ_HOME%\lib\daemonmanager.jar" -clean -m machines
+goto end
