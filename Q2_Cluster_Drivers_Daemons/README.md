@@ -6,3 +6,11 @@
 | `niodev` | Pure Java, uses Java NIO sockets over Ethernet/TCP. One JVM per rank, started by the daemon on each node. | Clusters / networks of PCs, portable |
 | `hybdev` | Hybrid: inside a node ranks are threads using the shared-memory (multicore/smpdev) device, between nodes it uses `niodev`. | Clusters of multicore machines |
 | `native` | JNI wrapper (`nativempjdev.dll`) forwards MPJ calls to a native MPI (MS-MPI, MPICH, Open MPI). Launched through `mpiexec`. | Fast interconnects, tuned native collectives |
+
+## 2. Building `nativempjdev.dll` in Visual Studio
+See [`native/BUILD_NATIVE.md`](native/BUILD_NATIVE.md).
+
+## 3. Machines file
+Plain text file named `machines`, one host name / IP per line (see [`machines`](machines)).
+Do not put comments in it: MPJ reads every non-empty line as a host name.
+Ranks are placed on the hosts in the order they are listed.
