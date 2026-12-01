@@ -1,0 +1,8 @@
+@echo off
+REM ------------------------------------------------------------------
+REM  PDC Lab - Assignment 3, Question 2
+REM  Helper for managing MPJ Express daemons on a Windows cluster.
+REM  Usage: cluster_admin.bat [boot|status|clean|halt|run]
+REM ------------------------------------------------------------------
+if "%MPJ_HOME%"=="" set MPJ_HOME=C:\Users\shamm\Downloads\mpj-v0_44\mpj-v0_44
+set PATH=%MPJ_HOME%\bin;%PATH%
