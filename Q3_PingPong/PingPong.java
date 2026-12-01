@@ -46,5 +46,7 @@ public class PingPong {
         System.out.println("[Rank " + rank + "] started on " + node
                 + " (communicator size = " + size + ")");
 
+        // One-element buffer: MPJ Express sends/receives Java arrays.
+        int[] counter = new int[1];
     }
 }
