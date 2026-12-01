@@ -19,5 +19,7 @@ public class DebugDemo {
 
         int rank = MPI.COMM_WORLD.Rank();
         int size = MPI.COMM_WORLD.Size();
+
+        int partial = computePartialSum(rank, size);   // BREAKPOINT
     }
 }
