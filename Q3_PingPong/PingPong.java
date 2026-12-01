@@ -74,5 +74,8 @@ public class PingPong {
             System.out.println("[Rank 1] Final counter = " + counter[0]
                     + ". Exiting loop.");
         }
+
+        // ---------- Stage 3: exit cleanly ----------
+        MPI.Finalize();
     }
 }
