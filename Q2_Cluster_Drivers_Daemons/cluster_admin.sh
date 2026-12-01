@@ -9,3 +9,7 @@ case "$1" in
   status) mpjstatus machines ;;   # report daemon state per node
   clean)  mpjclean  machines ;;   # kill stray MPJ processes on nodes
   halt)   mpjhalt   machines ;;   # stop all daemons
+  run)    mpjrun.sh -np 4 -dev niodev -machinesfile machines \
+              -Xmx1024m PingPong arg1 arg2 ;;
+  *) echo "Usage: $0 {boot|status|clean|halt|run}" ;;
+esac
