@@ -15,3 +15,9 @@ import mpi.MPIException;
  *
  * Author: Shammas Ud Din (247154), BSCYS-F24-B
  */
+public class JvmArgsDemo {
+
+    public static void main(String[] args) throws MPIException {
+        String[] appArgs = MPI.Init(args);
+    }
+}
