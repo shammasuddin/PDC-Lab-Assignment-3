@@ -21,4 +21,7 @@ public class PingPong {
 
     /** Message tag used for the "ping" (0 -> 1) direction. */
     private static final int PING_TAG = 100;
+
+    /** Message tag used for the "pong" (1 -> 0) direction. */
+    private static final int PONG_TAG = 200;
 }
