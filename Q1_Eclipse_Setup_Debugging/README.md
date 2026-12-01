@@ -34,3 +34,9 @@
 | Processes | Threads inside one JVM on one host | One JVM per rank on different nodes |
 | Debug endpoint | One JDWP socket on `localhost:8000` | One socket per process on its own node |
 | How Eclipse attaches | Remote Java Application → host + port | Hosts/ports come from the configuration (machines) file |
+
+## 6. Working-directory / state partition errors in cluster runs
+Each node starts its JVM in the daemon's own working directory, so ranks may not find the
+same class files or see different file state. Fix: give every node the same absolute folder
+(or a shared network drive), pass it with `-wdir`, copy the compiled classes there,
+run `mpjclean`/`mpjhalt` then `mpjboot` to restart daemons with a clean state.
