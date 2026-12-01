@@ -29,3 +29,7 @@ Helper scripts: [`cluster_admin.bat`](cluster_admin.bat), [`cluster_admin.sh`](c
 - JVM options go **before** the class name: `mpjrun.bat -np 2 -Xms256M -Xmx512M JvmArgsDemo alpha beta gamma`
 - Application arguments go **after** the class name and are returned by `String[] appArgs = MPI.Init(args);`
   (demo: [`JvmArgsDemo.java`](JvmArgsDemo.java)).
+- Logging is switched on in `%MPJ_HOME%\conf\mpjexpress.conf` by changing `OFF` to `DEBUG`:
+  - `mpjexpress.mpjrun.loglevel` → `mpjrun.log` in the current directory
+  - `mpjexpress.mpi.loglevel` → `%MPJ_HOME%\logs\<user>-mpj-<rank>.log`
+  - `mpjexpress.mpjdaemon.loglevel` → `%MPJ_HOME%\logs\daemon-<machine>.log`
