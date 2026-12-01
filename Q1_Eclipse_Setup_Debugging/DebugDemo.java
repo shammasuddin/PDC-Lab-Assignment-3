@@ -21,5 +21,9 @@ public class DebugDemo {
         int size = MPI.COMM_WORLD.Size();
 
         int partial = computePartialSum(rank, size);   // BREAKPOINT
+        System.out.println("Rank " + rank + " of " + size
+                + " -> partial sum = " + partial);
+
+        MPI.Finalize();
     }
 }
