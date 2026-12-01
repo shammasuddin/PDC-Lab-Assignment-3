@@ -1,2 +1,16 @@
 import mpi.MPI;
 import mpi.MPIException;
+
+/**
+ * PDC Lab - Assignment 3, Question 3
+ * Point-to-point Ping-Pong between two MPJ Express processes.
+ *
+ * Process 0 starts an integer counter at 0 and sends it to Process 1.
+ * Process 1 receives it, adds 1 and sends it back to Process 0.
+ * The exchange repeats until the counter reaches LIMIT (10),
+ * after which both processes leave the loop and call MPI.Finalize().
+ *
+ * Run (multicore):  mpjrun.bat -np 2 PingPong
+ *
+ * Author: Shammas Ud Din (247154), BSCYS-F24-B
+ */
