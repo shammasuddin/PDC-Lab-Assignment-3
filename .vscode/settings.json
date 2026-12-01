@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": ["Q1_Eclipse_Setup_Debugging", "Q3_PingPong", "Q4_ScatterGather"],
+    "java.project.outputPath": "out",
+    "java.project.referencedLibraries": [
+        "C:/Users/shamm/Downloads/mpj-v0_44/mpj-v0_44/lib/mpj.jar"
+    ],
+    "terminal.integrated.defaultProfile.windows": "Command Prompt",
+    "files.exclude": { "out": true }
+}
