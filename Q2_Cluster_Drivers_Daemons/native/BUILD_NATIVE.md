@@ -14,3 +14,6 @@ Prerequisites: Visual Studio (Desktop development with C++), MS-MPI runtime + SD
 7. **Source Files → Add → Existing Item…** → all `*.c` from the same folder.
 8. **Build → Build Solution** (Release | x64) → produces `x64\Release\nativempjdev.dll`.
 9. Copy `nativempjdev.dll` into `%MPJ_HOME%\lib`.
+10. Run: `mpjrun.bat -np 2 -dev native HelloWorld` (uses `mpiexec` underneath).
+
+Command-line equivalent (Developer Command Prompt), see `build_nativempjdev.bat`.
