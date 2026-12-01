@@ -18,4 +18,7 @@ public class PingPong {
 
     /** Counter value at which both processes stop exchanging messages. */
     private static final int LIMIT = 10;
+
+    /** Message tag used for the "ping" (0 -> 1) direction. */
+    private static final int PING_TAG = 100;
 }
