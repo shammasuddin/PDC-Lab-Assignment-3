@@ -14,3 +14,13 @@ See [`native/BUILD_NATIVE.md`](native/BUILD_NATIVE.md).
 Plain text file named `machines`, one host name / IP per line (see [`machines`](machines)).
 Do not put comments in it: MPJ reads every non-empty line as a host name.
 Ranks are placed on the hosts in the order they are listed.
+
+## 4. Daemon administration
+| Task | Windows | Linux |
+|---|---|---|
+| Boot | `mpjdaemon.bat -boot` (on every node, as Administrator) | `mpjboot machines` |
+| Status | `mpjdaemon.bat -status` | `mpjstatus machines` |
+| Clean | `java -jar %MPJ_HOME%\lib\daemonmanager.jar -clean -m machines` | `mpjclean machines` |
+| Halt | `mpjdaemon.bat -halt` | `mpjhalt machines` |
+
+Helper scripts: [`cluster_admin.bat`](cluster_admin.bat), [`cluster_admin.sh`](cluster_admin.sh).
