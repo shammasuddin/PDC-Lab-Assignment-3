@@ -1,4 +1,6 @@
 {
+    // PDC Lab - Assignment 3 build/run tasks (Terminal > Run Task...)
+    // Each task compiles with javac + mpj.jar and runs with mpjrun.bat (multicore).
     "version": "2.0.0",
     "options": {
         "env": {
@@ -6,20 +8,9 @@
             "JAVA_HOME": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.21.10002-hotspot",
             "PATH": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.21.10002-hotspot\\bin;C:\\Users\\shamm\\Downloads\\mpj-v0_44\\mpj-v0_44\\bin;${env:PATH}"
         },
-        "shell": {
-            "executable": "cmd.exe",
-            "args": [
-                "/d",
-                "/c"
-            ]
-        }
+        "shell": { "executable": "cmd.exe", "args": ["/d", "/c"] }
     },
-    "presentation": {
-        "reveal": "always",
-        "panel": "dedicated",
-        "clear": true,
-        "showReuseMessage": false
-    },
+    "presentation": { "reveal": "always", "panel": "dedicated", "clear": true, "showReuseMessage": false },
     "tasks": [
         {
             "label": "MPJ: Verify environment",
@@ -43,6 +34,12 @@
             "label": "Q3: Run PingPong (np=2, multicore)",
             "type": "shell",
             "command": "javac -cp %MPJ_HOME%\\lib\\mpj.jar -d out Q3_PingPong\\PingPong.java && cd out && mpjrun.bat -np 2 -dev multicore PingPong",
+            "problemMatcher": []
+        },
+        {
+            "label": "Q4: Run ScatterGather (np=4, multicore)",
+            "type": "shell",
+            "command": "javac -cp %MPJ_HOME%\\lib\\mpj.jar -d out Q4_ScatterGather\\ScatterGather.java && cd out && mpjrun.bat -np 4 -dev multicore ScatterGather",
             "problemMatcher": []
         }
     ]
