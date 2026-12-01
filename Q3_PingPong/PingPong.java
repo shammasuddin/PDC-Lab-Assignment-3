@@ -77,5 +77,6 @@ public class PingPong {
 
         // ---------- Stage 3: exit cleanly ----------
         MPI.Finalize();
+        System.out.println("[Rank " + rank + "] MPI.Finalize() done - terminated cleanly.");
     }
 }
