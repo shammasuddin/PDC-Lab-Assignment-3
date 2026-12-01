@@ -29,5 +29,9 @@ public class PingPong {
 
         // ---------- Stage 1: initialise the MPI environment ----------
         MPI.Init(args);
+
+        int rank = MPI.COMM_WORLD.Rank();   // id of this process
+        int size = MPI.COMM_WORLD.Size();   // total processes in COMM_WORLD
+        String node = MPI.Get_processor_name();
     }
 }
